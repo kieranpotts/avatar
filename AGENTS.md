@@ -20,4 +20,4 @@ Source and distributable files for Kieran Potts' online profile icon.
 The following technical standards (TS) govern this project. Fetch and ingest
 the relevant standards as-and-when required for the task at hand.
 
-- [**TS-9: Version Control**](https://kieranpotts.com/standards/009)
+- [**TS-9: Version Control**](https://kieranpotts.com/standards/009/AGENTS.md)
