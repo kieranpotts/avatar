@@ -15,6 +15,11 @@ Source and distributable files for Kieran Potts' online profile icon.
 - **`dist/`** — Exported images, organized by color persona (`blue`, `cyan`,
   `green`, `magenta`, `orange`, `pink`, `purple`, `red`, `teal`, `yellow`).
 
+## Rules
+
+- Agents SHOULD use `tmp/` at the repository root as their scratchpad. Create
+  the directory as needed. Git ignores its contents.
+
 ## References
 
 The following technical standards (TS) govern this project. Fetch and ingest
